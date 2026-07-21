@@ -1,0 +1,15 @@
+name,nintendoStatus,r18Allowed,url
+おたクラブ,OK,true,https://otaclub.jp/
+ポプルス,OK,true,https://www.popls.co.jp/
+プリントオン,OK,true,https://www.print-on.net/
+しまや出版,OK,true,https://www.shimaya.net/
+サングループ,OK,true,https://sungroup.co.jp/
+トム出版,OK,true,https://www.tomshuppan.co.jp/
+SUNRISE,NG,false,https://www.sunrisep.co.jp/
+Dメイト,NG,false,https://www.d-mate.net/
+STARBOOK,OK,false,https://www.starbooks.jp/
+栄光印刷,NG,false,https://www.eikou.com/
+太陽出版,NG,false,https://www.taiyoushuppan.co.jp/
+ACCEA,UNKNOWN,false,https://www.accea.co.jp/
+ベストプリント,UNKNOWN,false,https://www.bestprints.biz/
+プリントマウス,NG,false,https://www.print-mouse.com/

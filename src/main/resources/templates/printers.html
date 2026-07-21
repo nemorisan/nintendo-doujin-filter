@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nintendo Doujin Filter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <!-- 背景の星 -->
+    <div class="stars" aria-hidden="true">
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+    </div>
+
+    <h1 class="page-heading">Nintendo Doujin Filter</h1>
+
+    <p class="subtitle">某老舗ゲーム会社、同人誌印刷所検索</p>
+
+    <form action="/printers" method="get" class="search-form">
+
+        <label class="search-label">任天堂作品対応状況</label>
+
+        <select name="nintendo">
+
+            <option th:each="status : ${T(com.nintendodoujinfilter.NintendoStatus).values()}" th:value="${status}"
+                th:text="${status.getDisplayName()}" th:selected="${status == selectedNintendo}">
+            </option>
+
+        </select>
+
+        <button type="submit" class="btn-search">検索</button>
+
+    </form>
+
+<!-- 検索結果表示 -->
+<div class="cards">
+
+<div class="printer-card"
+     th:each="printer : ${printers}"
+     th:classappend="${printer.r18Allowed} ? ' r18-ok' : ' r18-ng'">
+
+    <h2 th:text="${printer.name}"></h2>
+
+    <p>
+        任天堂：
+        <span th:text="${printer.nintendoStatus}"></span>
+    </p>
+
+    <p>
+        R18：
+        <span th:text="${printer.r18Allowed ? '○' : '×'}"></span>
+    </p>
+
+    <a th:href="${printer.nintendoSearchUrl}"
+        target="_blank"
+        rel="noopener noreferrer">
+        条件を確認（[印刷所名] + 任天堂）
+    </a>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

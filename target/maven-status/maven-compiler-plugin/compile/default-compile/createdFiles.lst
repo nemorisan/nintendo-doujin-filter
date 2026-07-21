@@ -1,0 +1,7 @@
+com\nintendodoujinfilter\Main.class
+com\nintendodoujinfilter\controller\PrinterController.class
+com\nintendodoujinfilter\NintendoDoujinFilterApplication.class
+com\nintendodoujinfilter\Printer.class
+com\nintendodoujinfilter\PrinterService.class
+com\nintendodoujinfilter\NintendoStatus.class
+com\nintendodoujinfilter\PrinterReader.class
